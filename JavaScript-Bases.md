@@ -47,7 +47,7 @@ console.error(variable) // Log une erreur en console
 
 ## Fonctions
 ```jsx
-function sayHello(nom, prenom = 'Noname') { // Avec valeur par défaut 'Noname' si non renseignée
+function sayHello(nom, prenom) {
   var hi = `Hello ${prenom} ${nom}` // Exemple avec gabarit
   return hi
 }
