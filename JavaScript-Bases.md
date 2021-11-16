@@ -1,6 +1,6 @@
-[Accueil](home) > Les bases du Javascript
+[Accueil](home) > Les bases du JavaScript
 
-# Les bases du Javascript
+# Les bases du JavaScript
 
 ## Variables
 ```jsx
