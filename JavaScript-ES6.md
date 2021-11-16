@@ -22,7 +22,27 @@ import {auteur, PI, somme as sommeRename} from './helper/module-name' // Multi-i
 ```
 
 ## Template litérals
+On utilise ` `` ` (`AltGr + 7`) pour déclarer un template litéral
 ```jsx
+// On utilise `` (AltGr + 7) pour déclarer un template litéral
+let lib = `Ceci est un template
+avec un saut de ligne et la variable ${uneVariable}
+ou le résultat de ${10 + 5}`
 
+// Ceci est un template
+// avec un saut de ligne et la variable Lambda
+// ou le résultat de 15
 ```
 
+[Documentation sur le Template Litéral](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Template_literals)
+
+## 
+
+
+
+
+## Des fonctions
+### Math
+```jsx
+let valeurMax = Math.max(2, 5, 9) // Valeur max = 9
+```
