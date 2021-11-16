@@ -35,7 +35,7 @@ ou le résultat de ${10 + 5}`
 
 [Documentation sur le Template Litéral](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Template_literals)
 
-## Destructuring
+## Destructuring / Shorthand property names
 ```jsx
 const personne = {nom: 'Doe', prenom: 'John', age: 25}
 const {nom, prenom, age} = personne
@@ -49,6 +49,16 @@ const prenom = personne.prenom
 const age = personne.age
 ```
 
+Shorthand property names ("l'inverse") : 
+```jsx
+const monsieur = {nom, prenom, age} // Crée une classe si on a déjà les constantes
+```
+
+Avec un `Array` : 
+```jsx
+const valeurs = [1, 2, 3]
+const [un, deux, trois] = valeurs
+```
 
 ## Des fonctions
 ### Math
