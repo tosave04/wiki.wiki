@@ -39,7 +39,7 @@ console.warm(variable) // Log un avertissement en console
 console.error(variable) // Log une erreur en console
 ```
 
-## Fonction Javascript
+## Fonctions
 ```jsx
 function sayHello(nom, prenom) {
   var hi = `Hello ${prenom} ${nom}` // Exemple avec gabarit
