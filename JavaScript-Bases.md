@@ -26,6 +26,8 @@ variable.fonction(param) // On utilise la fonction qui est dans variable
 typeof variable // Le type d'une variable
 ```
 
+On utilise au maximum `const` et `let`, on évite `var` sauf si besoin d'une variable à portée globale
+
 ## Opérations
 ```jsx
 var resultat = 1 + 1 - 1 * 1 / 1 // Opérateurs basiques
@@ -74,6 +76,8 @@ if(isTrue) {
 
 const isOK = variable1 == variable2 ? true : false // Condition ? Vrai : Faux
 ```
+
+`Condition ? Vrai : Faux` est un raccourci très utilisé pour `if` `else`
 
 ## Des fonctions
 ### Array
