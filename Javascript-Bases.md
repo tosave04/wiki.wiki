@@ -71,14 +71,10 @@ if(isTrue) {
 const isOK = variable1 == variable2 ? true : false // Condition ? Vrai : Faux
 ```
 
-## Des Fonctions
+## Des fonctions
 ### Array
 ```js
 variableArray.push(variable) // Ajoute une variable à l'array
 var quantite = variableArray.length // Compte les éléments d'un array
 variableArray.includes('A') // Retourne true si 'A' est inclus dans variableArray
 ```
-
-
-
-
