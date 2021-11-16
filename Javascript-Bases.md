@@ -10,7 +10,8 @@ var variable = ['chaine', 123, ['A', "B"]] // Array [0,1,2[0,1]] <- index
 variable[0] + variable[2][1] // Donne 'chaineB'
 
 var variable = {'A': 123, 'B': 'chaine'} // Objet {'index': variable}
-variable['A'] + variable.B // Donne '123chaine'
+variable.C = [1, 2, 'Z'] // On ajoute ou modifie une propriété
+variable['A'] + variable.B + variable.C[2] // Donne '123chaineZ'
 
 typeof variable // Le type d'une variable
 ```
