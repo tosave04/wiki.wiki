@@ -6,6 +6,8 @@ var variable = 123 + 10 // Opérateur sur des nombres (sans '')
 var variable = 'chaine1' + "chaine2".concat('chaine3') // Concaténation de 2 chaînes
 var variable = `Texte ${variable1} ${a + b}` // Littéraux de gabarits avec `` et ${expression}
 
+const constante = 'Je ne bouge pas' // On déclare une donnée constante
+
 var variable = ['chaine', 123, ['A', "B"]] // Array [0,1,2[0,1]] <- index
 variable[0] + variable[2][1] // Donne 'chaineB'
 
@@ -57,14 +59,23 @@ for (var key in personne) { // Boucle un objet
 ```
 
 ## Conditions
+### If Else
 ```js
+// Opérateurs == === != > < >= <= && || !
+if(isTrue) {
+  return true // Actions si vrai
+} else {
+  return false // Actions si faux
+}
 
+const isOK = variable1 == variable2 ? true : false // Condition ? Vrai : Faux
 ```
 
 ## Fonctions sur les Array
 ```js
 variableArray.push(variable) // Ajoute une variable à l'array
 var quantite = variableArray.length // Compte les éléments d'un array
+variableArray.includes('A') // Retourne true si 'A' est inclus dans variableArray
 ```
 
 
