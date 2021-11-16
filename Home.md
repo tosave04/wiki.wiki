@@ -1,8 +1,8 @@
-# Mon Wiki de Mémos
+# Mon Wiki
 
-## Javascript
+## JavaScript
 
-[Les bases du Javascript](Javascript-Bases)
+[Les bases du JavaScript](Javascript-Bases)
 
 Variables | Opérations | Console | Fonctions | Boucles | Conditions
 
