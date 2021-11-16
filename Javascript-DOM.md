@@ -23,8 +23,9 @@ newTitre2.setAttributeNode(styleRed) // On applique l'attribut 'styleRed' à l'�
 onmouseover // Quand la souris entre
 onmouseleave // Quand la souris sort
 
-document.addEventListener('keydown', handlePress) // On utilise l'évènement 'keydown' pour déclancher la fonction handlePress()
-function handlePress(event) { // event comme callback
+// Écouteur d'évènements .addEventListener('type', fonction)
+document.addEventListener('keydown', handlePress) // On utilise l'évènement 'keydown' pour déclancher handlePress()
+function handlePress(event) { // Fonction handlePress avec Callback event
   var name = event.key // On récupère le nom de la touche
   var code = event.code // On récupère le code de la touche
 }
