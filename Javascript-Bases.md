@@ -1,4 +1,4 @@
-# Javascript - Bases
+# Les bases du Javascript
 
 ## Variables
 ```js
