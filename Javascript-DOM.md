@@ -1,7 +1,7 @@
 # Manipulation du DOM (Document Object Model)
 
 ## Éléments
-```js
+```jsx
 var newTitre2 = document.createElement('h2') // On crée un élément <h2> (ou balise au choix)
 newTitre2.innerHTML = 'Titre H2' // On y insère / modifie du HTML
 
@@ -12,13 +12,13 @@ document.getElementById('title').innerHTML = 'Welcome' // On modifie le HTML de 
 ```
 
 ## Attributs
-```js
+```jsx
 var styleRed = document.createAttribute('style', 'color:red;') // .createAttribute('type', 'valeur')
 newTitre2.setAttributeNode(styleRed) // On applique l'attribut 'styleRed' à l'élément 'newTitre2'
 ```
 
 ## Évènements
-```js
+```jsx
 <div onclick="handleClick()">Click Me</div> // Quand on clic on appel la fonction handleClick()
 onmouseover // Quand la souris entre
 onmouseleave // Quand la souris sort
@@ -38,7 +38,7 @@ document.removeEventListener('keydown', handlePress) // On retire l'écouteur d'
 
 ## Des fonctions
 ### Date Time
-```js
+```jsx
 new Date().toLocalDateString() // Récupère la date jj/mm/aaaa
 new Date().toLocalTimeString() // Récupère l'heure hh:mm:ss
 ```
