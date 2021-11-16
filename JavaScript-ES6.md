@@ -64,7 +64,7 @@ const [un, deux, trois] = valeurs
 ```jsx
 const uneFonction = () => 'Hello'
 const sayHelloName = name => 'Hello ' + name
-const somme = (a, b) => a + b
+const somme = (a, b = 5) => a + b // Avec b valant 5 par défaut (si non renseigné)
 const fonctionComplexe = (a, b, c) => {
   let res = a + b + c
   return res
