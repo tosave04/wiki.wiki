@@ -78,4 +78,5 @@ const fonctionComplexe = (a, b, c) => {
 ```jsx
 const valeurMax = Math.max(2, 5, 9) // Valeur max = 9
 const puissance = Math.pow(10, 3) // 10 puissance 3 = 1000
+const arrondi = Math.round(9.999) // arrondi = 10
 ```
