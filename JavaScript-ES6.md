@@ -22,9 +22,8 @@ import {auteur, PI, somme as sommeRename} from './helper/module-name' // Multi-i
 ```
 
 ## Template litérals
-On utilise ` `` ` (`AltGr + 7`) pour déclarer un template litéral
+On utilise les backquotes ` `` ` (`AltGr + 7`) pour déclarer un template litéral
 ```jsx
-// On utilise `` (AltGr + 7) pour déclarer un template litéral
 let lib = `Ceci est un template
 avec un saut de ligne et la variable ${uneVariable}
 ou le résultat de ${10 + 5}`
