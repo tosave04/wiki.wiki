@@ -35,9 +35,19 @@ ou le résultat de ${10 + 5}`
 
 [Documentation sur le Template Litéral](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Template_literals)
 
-## 
+## Destructuring
+```jsx
+const personne = {nom: 'Doe', prenom: 'John', age: 25}
+const {nom, prenom, age} = personne
+```
 
-
+Est équivalent à : 
+```jsx
+const personne = {nom: 'Doe', prenom: 'John', age: 25}
+const nom = personne.nom
+const prenom = personne.prenom
+const age = personne.age
+```
 
 
 ## Des fonctions
