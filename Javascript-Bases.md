@@ -11,7 +11,11 @@ variable[0] + variable[2][1] // Donne 'chaineB'
 
 var variable = {'A': 123, 'B': 'chaine'} // Objet {'index': variable}
 variable.C = [1, 2, 'Z'] // On ajoute ou modifie une propriété
-variable['A'] + variable.B + variable.C[2] // Donne '123chaineZ'
+variable['A'] + variable.B + variable.C[2] // Donne '123chaineZ', accès 
+
+function uneFonction(param) {...}
+variable.fonction = uneFonction // On peut ajouter une fonction à un objet
+variable.fonction(param) // On utilise la fonction qui est dans variable
 
 typeof variable // Le type d'une variable
 ```
@@ -46,6 +50,15 @@ var resultat = sayHello('Savournin', 'Thomas')
 for (var i = 0; i < 10; i++) { // Boucle basique de 0 à 9
   console.log('action n°', i)
 }
+
+for (var key in personne) { // Boucle un objet
+  console.log(personne[key])
+}
+```
+
+## Conditions
+```js
+
 ```
 
 ## Fonctions sur les Array
