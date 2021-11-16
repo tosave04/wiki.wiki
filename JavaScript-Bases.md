@@ -8,6 +8,8 @@ var variable = 123 + 10 // Opérateur sur des nombres (sans '')
 var variable = 'chaine1' + "chaine2".concat('chaine3') // Concaténation de 2 chaînes
 var variable = `Texte ${variable1} ${a + b}` // Littéraux de gabarits avec `` et ${expression}
 
+var variable = 'Variable à portée globale'
+let variable = 'variable à portée limitée au bloc' // ex: bloc de fonction, if ...
 const constante = 'Je ne bouge pas' // On déclare une donnée constante
 
 var variable = ['chaine', 123, ['A', "B"]] // Array [0,1,2[0,1]] <- index
