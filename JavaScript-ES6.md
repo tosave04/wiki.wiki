@@ -62,6 +62,7 @@ const [un, deux, trois] = valeurs
 
 ## Fonctions fléchées
 ```jsx
+// Toutes ces fonctions retournent un résultat
 const uneFonction = () => 'Hello'
 const sayHelloName = name => 'Hello ' + name
 const somme = (a, b = 5) => a + b // Avec b valant 5 par défaut (si non renseigné)
