@@ -9,3 +9,17 @@ newDiv.appendChild(newTitre2) // On ajoute newTitre2 dans newDiv
 
 document.getElementById('title').innerHTML = 'Welcome' // On modifie le HTML de l'élément d'id 'title'
 ```
+
+## Les attributs
+```js
+var styleRed = document.createAttribute('style', 'color:red;') // .createAttribute('type', 'valeur')
+newTitre2.setAttributeNode(styleRed) // On applique l'attribut 'styleRed' à l'élément 'newTitre2'
+```
+
+## Évènements
+```js
+
+```
+
+
+
