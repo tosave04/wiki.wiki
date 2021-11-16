@@ -74,5 +74,6 @@ const fonctionComplexe = (a, b, c) => {
 ## Des fonctions
 ### Math
 ```jsx
-let valeurMax = Math.max(2, 5, 9) // Valeur max = 9
+const valeurMax = Math.max(2, 5, 9) // Valeur max = 9
+const puissance = Math.pow(10, 3) // 10 puissance 3 = 1000
 ```
