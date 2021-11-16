@@ -24,7 +24,7 @@ onmouseover // Quand la souris entre
 onmouseleave // Quand la souris sort
 
 // Écouteur d'évènements .addEventListener('type', fonction)
-document.addEventListener('keydown', handlePress) // On utilise l'évènement 'keydown' pour déclancher handlePress()
+document.addEventListener('keydown', handlePress) // Évènement 'keydown' pour déclencher handlePress()
 function handlePress(event) { // Fonction handlePress avec Callback event
   var name = event.key // On récupère le nom de la touche
   var code = event.code // On récupère le code de la touche
