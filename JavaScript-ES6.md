@@ -73,6 +73,28 @@ const fonctionComplexe = (a, b, c) => {
 }
 ```
 
+## Gestion des null et undefined
+### Nullish coalishing
+```jsx
+// retourne 'Anonyme' si name est null ou undefined
+const nameSafe = name ?? 'Anonyme'
+```
+
+### Optionnel chaining
+```jsx
+// Équivalent à tester avec if (personne && personne.adresse && personne.adresse.ville)
+const codePostal = personne?.adresse?.ville?.cp
+```
+
+## Opérateur ternaire
+```jsx
+function welcome(isAdmin) {
+  // Équivalent à if else
+  // test ? expression si vrai : expression si faux
+  return isAdmin ? 'Hello Admin' : 'Hello Member'
+}
+```
+
 ## Des fonctions
 ### Math
 ```jsx
