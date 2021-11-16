@@ -15,7 +15,7 @@ const constante = 'Je ne bouge pas' // On déclare une donnée constante
 var variable = ['chaine', 123, ['A', "B"]] // Array [0,1,2[0,1]] <- index
 variable[0] + variable[2][1] // Donne 'chaineB'
 
-var variable = {'A': 123, 'B': 'chaine'} // Objet {'index': variable}
+var variable = {A: 123, B: 'chaine'} // Objet {'index': variable}
 variable.C = [1, 2, 'Z'] // On ajoute ou modifie une propriété
 variable['A'] + variable.B + variable.C[2] // Donne '123chaineZ', accès 
 
