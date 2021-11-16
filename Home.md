@@ -4,4 +4,4 @@
 
 [Les bases du Javascript](Javascript-Bases)
 
-[Manipulation du DOM (Document Object Model)](Javascript-DOM)
+[Manipulation du DOM](Javascript-DOM)
