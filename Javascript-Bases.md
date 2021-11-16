@@ -5,8 +5,13 @@
 var variable = 123 + 10 // Opérateur sur des nombres (sans '')
 var variable = 'chaine1' + "chaine2".concat('chaine3') // Concaténation de 2 chaînes
 var variable = `Texte ${variable1} ${a + b}` // Littéraux de gabarits avec `` et ${expression}
-var variable = ['chaine', 123, ['A', "B"]] // Array
-var variable = {'A': 123, 'B': 'chaine'} // Objet
+
+var variable = ['chaine', 123, ['A', "B"]] // Array [0,1,2[0,1]] <- index
+variable[0] + variable[2][1] // Donne 'chaineB'
+
+var variable = {'A': 123, 'B': 'chaine'} // Objet {'index': variable}
+variable['A'] + variable.B // Donne '123chaine'
+
 typeof variable // Le type d'une variable
 ```
 
@@ -25,7 +30,7 @@ console.warm(variable) // Log un avertissement en console
 console.error(variable) // Log une erreur en console
 ```
 
-## Fonctions
+## Fonction Javascript
 ```js
 function sayHello(nom, prenom) {
   var hi = `Hello ${prenom} ${nom}` // Exemple avec gabarit
@@ -33,5 +38,21 @@ function sayHello(nom, prenom) {
 }
 var resultat = sayHello('Savournin', 'Thomas')
 ```
+
+## Boucles
+### For
+```js
+for (var i = 0; i < 10; i++) { // Boucle basique de 0 à 9
+  console.log('action n°', i)
+}
+```
+
+## Fonctions sur les Array
+```js
+variableArray.push(variable) // Ajoute une variable à l'array
+var quantite = variableArray.length // Compte les éléments d'un array
+```
+
+
 
 
