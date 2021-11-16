@@ -1,7 +1,7 @@
 # Les bases du Javascript
 
 ## Variables
-```js
+```jsx
 var variable = 123 + 10 // Opérateur sur des nombres (sans '')
 var variable = 'chaine1' + "chaine2".concat('chaine3') // Concaténation de 2 chaînes
 var variable = `Texte ${variable1} ${a + b}` // Littéraux de gabarits avec `` et ${expression}
@@ -23,7 +23,7 @@ typeof variable // Le type d'une variable
 ```
 
 ## Opérations
-```js
+```jsx
 var resultat = 1 + 1 - 1 * 1 / 1 // Opérateurs basiques
 resultat ++; resultat -- // Increment Decrement
 var resultat = 10 ** 2 // Exponentiation 10^2
@@ -31,14 +31,14 @@ var resultat = 10 % 4 // Modulo (reste d'une division)
 ```
 
 ## Console
-```js
+```jsx
 console.log(variable1, variable2, [...]) // Log basique en console
 console.warm(variable) // Log un avertissement en console
 console.error(variable) // Log une erreur en console
 ```
 
 ## Fonction Javascript
-```js
+```jsx
 function sayHello(nom, prenom) {
   var hi = `Hello ${prenom} ${nom}` // Exemple avec gabarit
   return hi
@@ -48,7 +48,7 @@ var resultat = sayHello('Savournin', 'Thomas')
 
 ## Boucles
 ### For
-```js
+```jsx
 for (var i = 0; i < 10; i++) { // Boucle basique de 0 à 9
   console.log('action n°', i)
 }
@@ -60,7 +60,7 @@ for (var key in personne) { // Boucle un objet
 
 ## Conditions
 ### If Else
-```js
+```jsx
 // Opérateurs == === != > < >= <= && || !
 if(isTrue) {
   return true // Actions si vrai
@@ -73,7 +73,7 @@ const isOK = variable1 == variable2 ? true : false // Condition ? Vrai : Faux
 
 ## Des fonctions
 ### Array
-```js
+```jsx
 variableArray.push(variable) // Ajoute une variable à l'array
 var quantite = variableArray.length // Compte les éléments d'un array
 variableArray.includes('A') // Retourne true si 'A' est inclus dans variableArray
