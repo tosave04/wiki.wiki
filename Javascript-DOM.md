@@ -41,4 +41,3 @@ document.removeEventListener('keydown', handlePress) // On retire l'écouteur d'
 new Date().toLocalDateString() // Récupère la date jj/mm/aaaa
 new Date().toLocalTimeString() // Récupère l'heure hh:mm:ss
 ```
-
