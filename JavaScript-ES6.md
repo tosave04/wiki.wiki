@@ -60,6 +60,17 @@ const valeurs = [1, 2, 3]
 const [un, deux, trois] = valeurs
 ```
 
+## Fonctions fléchées
+```jsx
+const uneFonction = () => 'Hello'
+const sayHelloName = name => 'Hello ' + name
+const somme = (a, b) => a + b
+const fonctionComplexe = (a, b, c) => {
+  let res = a + b + c
+  return res
+}
+```
+
 ## Des fonctions
 ### Math
 ```jsx
