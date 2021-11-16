@@ -12,4 +12,8 @@ Variables | Opérations | Console | Fonctions | Boucles | Conditions
 
 [Prérequis JavaScript ES6](JavaScript-ES6)
 
-ESModule | Template Literals
+ESModule | Template litérals | Destructuring | Shorthand property names
+
+Fonctions fléchées | Nullish coalishing | Optionnel chaining
+
+Opérateur ternaire | Rest / Spread
