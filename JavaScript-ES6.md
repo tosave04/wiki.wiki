@@ -129,6 +129,16 @@ simulation(120).then(
 
 [Programmation asynchrone avec async et await](https://developer.mozilla.org/fr/docs/Learn/JavaScript/Asynchronous/Async_await)
 ```jsx
+async function simulationAwait(test) {
+  try {
+    let resultat = await simulation(test)
+    return `OK ${resultat}`
+  } catch (error) {
+    return `KO ${error}`
+  }
+}
+simulationAwait(120).then(e => console.log(e))
+
 // On peut rendre une fonction classique Async
 const hello = async () => {return "Bonjour"} // Retourne une Promise
 hello().then(console.log);
