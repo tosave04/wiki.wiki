@@ -111,6 +111,8 @@ const personne2 = {...personne, rue: 17} // Avec un objet
 ```
 
 ## Promise async await
+[Documentation sur Promise](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+
 ```jsx
 // On retourne si une condition est résolue ou pas
 function simulation(test) {
