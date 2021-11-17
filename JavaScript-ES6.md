@@ -112,12 +112,11 @@ const personne2 = {...personne, rue: 17} // Avec un objet
 
 ## Promise async await
 [Documentation sur Promise](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Promise)
-
 ```jsx
 // On retourne si une condition est résolue ou pas
 function simulation(test) {
   return new Promise((resolve, reject) => {
-    test > 100 ? resolve('OK') : reject('KO Erreur')
+    setTimeout(() => test > 100 ? resolve('OK') : reject('KO Erreur'), 300)
   })
 }
 
@@ -126,6 +125,21 @@ simulation(120).then(
   e => console.log(e), // e : si c'est resolve
   err => console.error(err) // err : si c'est reject
 )
+```
+
+[Programmation asynchrone avec async et await](https://developer.mozilla.org/fr/docs/Learn/JavaScript/Asynchronous/Async_await)
+```jsx
+// On peut rendre une fonction classique Async
+const hello = async () => {return "Bonjour"} // Retourne une Promise
+hello().then(console.log);
+
+// Fin du code s'affiche en premier
+simulation(120).then(console.log)
+console.log('Fin du code')
+
+// await stop le code en attente de la promesse, Fin du code s'affiche après
+console.log(await simulation(120))
+console.log('Fin du code')
 ```
 
 ## Des fonctions
