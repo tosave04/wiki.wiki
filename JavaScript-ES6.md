@@ -119,6 +119,8 @@ const arrondi = Math.round(9.999) // arrondi = 10
 ```
 
 ### Array
+[Toutes les méthodes à appliquer sur un Array](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array)
+
 ```jsx
 const unArray = [5, 12, 8, 130, 44];
 
