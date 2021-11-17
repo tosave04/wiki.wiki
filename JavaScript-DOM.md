@@ -11,12 +11,16 @@ var newDiv = document.getElementById('idDiv') // On récupère l'élément d'id 
 newDiv.appendChild(newTitre2) // On ajoute newTitre2 dans newDiv
 
 document.getElementById('title').innerHTML = 'Welcome' // On modifie le HTML de l'élément d'id 'title'
+
+.textContent = '...' // Ajoute du contenu à un élément
 ```
 
 ## Attributs
 ```jsx
 var styleRed = document.createAttribute('style', 'color:red;') // .createAttribute('type', 'valeur')
 newTitre2.setAttributeNode(styleRed) // On applique l'attribut 'styleRed' à l'élément 'newTitre2'
+
+.className = '...' // Ajoute une class à un élément
 ```
 
 ## Évènements
