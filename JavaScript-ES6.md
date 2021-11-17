@@ -99,6 +99,16 @@ function welcome(isAdmin) {
 ```
 
 ## Rest / Spread
+Rest parameters `...args` permet de recopier des `array` ou `objet` sans tout spéficier
+
+```jsx
+const arr = [5, 6, 8, 4, 9]
+Math.min(...arr) // Rest parameters, retourne 4
+Math.min(arr[0], arr[1], arr[2], arr[3], arr[4]) // Équivalent
+
+const personne = {nom: 'mike', prenom: 'codeur', adresse: 'bali'}
+const personne2 = {...personne, rue: 17} // Avec un objet
+```
 
 ## Des fonctions
 ### Math
