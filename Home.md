@@ -16,7 +16,7 @@ ESModule | Template litérals | Destructuring | Shorthand property names
 
 Fonctions fléchées | Nullish coalishing | Optionnel chaining
 
-Opérateur ternaire | Rest / Spread
+Opérateur ternaire | Rest / Spread | Promise async await | Array
 
 ## React
 
