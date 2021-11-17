@@ -120,5 +120,17 @@ const arrondi = Math.round(9.999) // arrondi = 10
 
 ### Array
 ```jsx
+const unArray = [5, 12, 8, 130, 44];
 
+unArray.find(element => element > 10) // 12, Cherche le premier élément qui correspond
+unArray.filter(x => x < 40) // [5, 12, 8], Cherche les éléments
+
+unArray.some(x => x == 44) // true, Au moins un élément doit correspondre
+unArray.every(x => x < 40) // false, Tous les éléments doivent correspondre
+
+unArray.map(x => x * 2) // [10, 24, 16, 260, 88], Applique la fonction sur chaque élément
+
+const somme = (previous, current) => previous + current
+unArray.reduce(somme) // 199, Traite chaque valeur de la liste
+unArray.reduce(somme, 50) // 249, Avec 2ème argument comme valeur de départ
 ```
