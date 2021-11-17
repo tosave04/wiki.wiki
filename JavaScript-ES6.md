@@ -110,6 +110,22 @@ const personne = {nom: 'mike', prenom: 'codeur', adresse: 'bali'}
 const personne2 = {...personne, rue: 17} // Avec un objet
 ```
 
+## Promise async await
+```jsx
+// On retourne si une condition est résolue ou pas
+function simulation(test) {
+  return new Promise((resolve, reject) => {
+    test > 100 ? resolve('OK') : reject('KO Erreur')
+  })
+}
+
+// On exécute la fonction et on réagit en fonction du résultat
+simulation(120).then(
+  e => console.log(e), // e : si c'est resolve
+  err => console.error(err) // err : si c'est reject
+)
+```
+
 ## Des fonctions
 ### Math
 ```jsx
@@ -135,4 +151,9 @@ unArray.map(x => x * 2) // [10, 24, 16, 260, 88], Applique la fonction sur chaqu
 const somme = (previous, current) => previous + current
 unArray.reduce(somme) // 199, Traite chaque valeur de la liste
 unArray.reduce(somme, 50) // 249, Avec 2ème argument comme valeur de départ
+```
+
+### Divers
+```jsx
+setTimeout(function(){alert('Hello')}, 3000) // Exécute la fonction après 3000 ms
 ```
