@@ -142,3 +142,14 @@ const color = 'white' // Une prop
 
 ## Rendu de tableaux
 
+⚠️ En React les props `key` sont obligatoires sur des éléments de même types quand ils sont dans un même noeud
+
+```jsx
+<ul>
+  <li key="1"><li key="1"><li key="1">
+</ul>
+```
+
+[Manipulation des tableaux (Array)](https://github.com/tosave04/wiki/wiki/JavaScript-ES6#array)
+
+## 
