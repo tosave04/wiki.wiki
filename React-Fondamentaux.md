@@ -80,8 +80,6 @@ Les `props` sont en lecture seule, elles ne sont pas modifiées dans le composan
 
 Ne pas oublier `Babel` dans la balise `<script type="text/babel">`
 
-Exemple : 
-
 ```jsx
 function Welcome({color}{children}) {
   return <p style="color:{color};">Bonjour {children}</p>
