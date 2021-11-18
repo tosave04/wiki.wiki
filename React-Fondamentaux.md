@@ -75,14 +75,14 @@ const children = (<>{h1Element}{h2Element}</>)
 ### Création d'un composant
 Déclaration d'un composant ❌ `function welcome(props){}` Il faut une majuscule !
 
-✔️ `function Welcome({class}{children}){}` On peut décomposer les `props`
+✔️ `function Welcome({class, children}){}` On peut décomposer les `props`
 
 Les `props` sont en lecture seule, elles ne sont pas modifiées dans le composant
 
 Ne pas oublier `Babel` dans la balise `<script type="text/babel">`
 
 ```jsx
-function Welcome({color}{children}) {
+function Welcome({color, children}) {
   return <p style="color:{color};">Bonjour {children}</p>
 }
 
@@ -105,10 +105,10 @@ On fait des tests de valisation sur les Props |
 ```jsx
 <script src="https://unpkg.com/prop-types@15.7.2/prop-types.js"></script>
 
-function Welcome({color}{children}) {...}
+function Welcome({color, children}) {...}
 
 Welcome.propTypes = {
-  color: PropTypes.string // Doit être une chaîne de caractères
+  color: PropTypes.string, // Doit être une chaîne de caractères
   children: PropTypes.string..isRequired // Est également requis
 }
 ```
