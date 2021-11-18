@@ -78,6 +78,8 @@ Déclaration d'un composant ❌ `function welcome(props){}` Il faut une majuscul
 
 Les `props` sont en lecture seule, elles ne sont pas modifiées dans le composant
 
+Ne pas oublier `Babel` dans la balise `<script type="text/babel">`
+
 Exemple : 
 
 ```jsx
