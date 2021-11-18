@@ -112,3 +112,18 @@ Welcome.propTypes = {
   children: PropTypes.string..isRequired // Est également requis
 }
 ```
+
+## Style CSS en React
+```html
+// En CSS classique
+<div class="warning" style="background-color: red; margin-top: 10px;"></div>
+```
+
+`class` devient `className`,
+[Différences éléments DOM](https://fr.reactjs.org/docs/dom-elements.html) et on doit utiliser du
+[camelCase](https://textedit.tools/camelcase)
+
+```jsx
+<div className="warning" style="{{backgroundColor: red, marginTop: 10px}}"></div> // en React
+```
+
