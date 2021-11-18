@@ -72,4 +72,12 @@ const children = (<>{h1Element}{h2Element}</>)
 ```
 
 ## Composants et Props
+Déclaration d'un composant ❌ `function welcome(props){}` Il faut une majuscule !
 
+✔️ `function Welcome({children}){}` On peut décomposer les `props`
+
+Les `props` sont en lecture seule, elles ne sont pas modifiées dans le composant
+
+```jsx
+
+```
