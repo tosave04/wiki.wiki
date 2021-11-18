@@ -58,7 +58,8 @@ const titreEl = <h1 {...props}></h1>
 ## Fragment
 /!\ Ne fonctionne pas : `const children = <h1>bienvenue</h1><h2>bienvenue</h2>`
 
-En JSX les nœuds doivent être encapsulés, solution `React.Fragment` : 
+En JSX les nœuds doivent être encapsulés, solution `React.Fragment`
+([documentation](https://fr.reactjs.org/docs/fragments.html)) : 
 
 ```jsx
 const children = <div><h1>bienvenue</h1><h2>bienvenue</h2></div> // ajout d'une div <- A NE PAS FAIRE !
