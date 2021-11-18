@@ -131,8 +131,8 @@ On peut importer du CSS avec `import 'chemin/relatif/style.css'`
 
 On se souvient des Spreads
 ```jsx
-const style = {font-size: '2em', backgroudColor: 'black'} // Un objet
-const color = 'white' // Une variable
+const style = {font-size: '2em', backgroudColor: 'black'} // Un objet de props
+const color = 'white' // Une props
 
 <div style={{color, border: '1px solid', ...style}}> // On regroupe en un objet
 ```
