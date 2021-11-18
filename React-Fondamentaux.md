@@ -85,6 +85,8 @@ function Welcome({color}{children}) {
   return <p style="color:{color};">Bonjour {children}</p>
 }
 
+const resultat = Welcome({color: 'red', children: 'Thomas'})
+
 const resultat = <Welcome color="red">Thomas</Welcome>
 
 const children = 'Thomas'
