@@ -72,6 +72,7 @@ const children = (<>{h1Element}{h2Element}</>)
 ```
 
 ## Composants et Props
+### Création d'un composant
 Déclaration d'un composant ❌ `function welcome(props){}` Il faut une majuscule !
 
 ✔️ `function Welcome({class}{children}){}` On peut décomposer les `props`
@@ -93,4 +94,17 @@ const children = 'Thomas'
 const color = 'red'
 const props = {children, color}
 const resultat = <Welcome {...props} />
+```
+
+### Validation PropType
+On fait des tests de valisation sur les Props |
+[Documentation PropTypes](https://fr.reactjs.org/docs/typechecking-with-proptypes.html)
+
+```jsx
+<script src="https://unpkg.com/prop-types@15.7.2/prop-types.js"></script>
+
+Welcome.propTypes = {
+  color: PropTypes.string // Doit être une chaîne de caractères
+  children: PropTypes.string..isRequired // Est également requis
+}
 ```
