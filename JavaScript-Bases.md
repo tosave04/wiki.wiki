@@ -28,7 +28,7 @@ typeof variable // Le type d'une variable
 
 On utilise au maximum `const` et `let`, on évite `var` sauf si besoin d'une variable à portée globale
 
-Section sur les [Template Litérals](JavaScript-ES6#template-litérals)
+🔗 Section sur les [Template Litérals](JavaScript-ES6#template-litérals)
 
 ## Opérations
 ```jsx
