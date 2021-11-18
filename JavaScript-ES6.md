@@ -173,6 +173,7 @@ unArray.some(x => x == 44) // true, Au moins un élément doit correspondre
 unArray.every(x => x < 40) // false, Tous les éléments doivent correspondre
 
 unArray.map(x => x * 2) // [10, 24, 16, 260, 88], Applique la fonction sur chaque élément
+unArray.map((objet, index) => `Id ${index} contient ${objet}`)
 
 const somme = (previous, current) => previous + current
 unArray.reduce(somme) // 199, Traite chaque valeur de la liste
