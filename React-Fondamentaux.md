@@ -150,6 +150,6 @@ const color = 'white' // Une prop
 </ul>
 ```
 
-[Manipulation des tableaux (Array)](https://github.com/tosave04/wiki/wiki/JavaScript-ES6#array)
+🔗 [Manipulation des tableaux (Array)](https://github.com/tosave04/wiki/wiki/JavaScript-ES6#array)
 
 ## 
