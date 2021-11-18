@@ -134,6 +134,6 @@ On se souvient des Spreads
 const style = {font-size: '2em', backgroudColor: 'black'} // Un objet
 const color = 'white' // Une variable
 
-<div style={{...style, color, border: '1px solid'}}> // On regroupe en un objet
+<div style={{color, border: '1px solid', ...style}}> // On regroupe en un objet
 ```
 ⚠️ L'ordre est important, les derniers styles seront en surcharge
