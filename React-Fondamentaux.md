@@ -114,6 +114,8 @@ Welcome.propTypes = {
 ```
 
 ## Style CSS en React
+On peut importer du CSS avec `import 'chemin/relatif/style.css'`
+
 ```html
 // En CSS classique
 <div class="warning" style="background-color: red; margin-top: 10px;"></div>
@@ -127,3 +129,11 @@ Welcome.propTypes = {
 <div className="warning" style="{{backgroundColor: red, marginTop: 10px}}"></div> // en React
 ```
 
+On se souvient des Spreads
+```jsx
+const style = {font-size: '2em', backgroudColor: 'black'} // Un objet
+const color = 'white' // Une variable
+
+<div style={{...style, color, border: '1px solid'}}> // On regroupe en un objet
+```
+⚠️ L'ordre est important, les derniers styles seront en surcharge
