@@ -100,8 +100,12 @@ const resultat = <Welcome {...props} />
 On fait des tests de valisation sur les Props |
 [Documentation PropTypes](https://fr.reactjs.org/docs/typechecking-with-proptypes.html)
 
+❌ Obsolète avec l'utilisation de TypeScript
+
 ```jsx
 <script src="https://unpkg.com/prop-types@15.7.2/prop-types.js"></script>
+
+function Welcome({color}{children}) {...}
 
 Welcome.propTypes = {
   color: PropTypes.string // Doit être une chaîne de caractères
