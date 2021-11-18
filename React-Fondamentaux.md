@@ -96,6 +96,8 @@ const props = {children, color}
 const resultat = <Welcome {...props} />
 ```
 
+Si un composant `return null` il n'affichera rien
+
 ### Validation PropType
 On fait des tests de valisation sur les Props |
 [Documentation PropTypes](https://fr.reactjs.org/docs/typechecking-with-proptypes.html)
@@ -137,3 +139,6 @@ const color = 'white' // Une prop
 <div style={{color, border: '1px solid', ...style}}> // On regroupe en un objet
 ```
 ⚠️ L'ordre est important, les derniers styles seront en surcharge
+
+## Rendu de tableaux
+
