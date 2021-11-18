@@ -5,6 +5,7 @@
 ## React et ReactDOM
 ### Insérer les bibliothèques
 Bibliothèques à utiliser dans le `head` (ici source serveur unkg)
+
 ```jsx
 <script src="https://unpkg.com/react@17.0.2/umd/react.development.js"></script> // React
 <script src="https://unpkg.com/react-dom@17.0.2/umd/react-dom.development.js"></script> // ReactDOM
@@ -32,8 +33,42 @@ const titreEl = React.createElement('h1', {children: 'Titre principal'})
 ReactDOM.render(divEl, rootEl) // Intègre divEl dans rootEl
 ```
 
+## Bases du JSX
+[Documentation JSX](https://fr.reactjs.org/docs/introducing-jsx.html)
 
-## JSX
+```jsx
+// Sont des éléments équivalents : 
+
+const titreEl = React.createElement('h1', {id: 'titre1', class: 'style1'}, 'Titre principal')
+
+const titreEl = <h1 id="titre1" class="style1">Titre principal</h1>
+
+const attrId = 'titre1'
+const attrClass = 'style1'
+const children = 'Titre principal'
+const titreEl = <h1 id={attrId} class={attrClass}>{children}</h1>
+
+const props = {attrId, attrClass}
+const titreEl = <h1 {...props}>{children}</h1>
+
+const props = {attrId, attrClass, children}
+const titreEl = <h1 {...props}></h1>
+```
+
+## Fragment
+/!\ Ne fonctionne pas : `const children = <h1>bienvenue</h1><h2>bienvenue</h2>`
+
+En JSX les nœuds doivent être encapsulés, solution `React.Fragment` : 
+
+```jsx
+const children = <div><h1>bienvenue</h1><h2>bienvenue</h2></div> // ajout d'une div <- A NE PAS FAIRE !
+
+const h1Element = <h1>bienvenue</h1>
+const h2Element = <h2>bienvenue</h2>
+const children = (<React.Fragment>{h1Element}{h2Element}</React.Fragment>)
+
+const children = (<>{h1Element}{h2Element}</>)
+```
 
 ## Composants et Props
 
