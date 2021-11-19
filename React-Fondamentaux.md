@@ -152,4 +152,25 @@ const color = 'white' // Une prop
 
 🔗 [Manipulation des tableaux (Array)](https://github.com/tosave04/wiki/wiki/JavaScript-ES6#array)
 
-## 
+## useRef et useState
+
+Avec `useRef` on fait un composant non contrôlé (équivalent à `createRef`)
+```jsx
+const persoRef = React.useRef()
+persoRef.current.value = 'nouvelle valeur'
+
+return (
+<input type="text" name="perso" ref={persoRef} />
+)
+```
+
+On préfère useState pour contrôler les évènements (composant contrôlé)
+```jsx
+const [perso, setPerso] = React.useState('valeur par défaut')
+const handleChange = event => setPerso('nouvelle valeur, on peut utiliser une fonction')
+
+return (
+<input type="text" name="perso" onChange={handleChange} />
+<div>{perso}</div> // On affiche la valeur en temps réel
+)
+```
