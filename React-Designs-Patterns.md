@@ -1,0 +1,28 @@
+# Les Designs Patterns de React
+
+## Proxy Components
+
+Ce sont des Components qui retournent un fragment
+
+```jsx
+function Button(props) {
+  return <div {...props}></div>
+}
+
+const affichage = <Button prop1={a} prop2={b}>La prop Children</Button>
+```
+
+## Props Functions
+
+On peut passer des fonctions en Props dans des Components
+
+```jsx
+function Calcul({nb1, nb2, operation}) {
+  const opName = operation.name // Permet de récupérer le nom de la fonction
+  const resultat = operation(nb1, nb2)
+  return <div>L'opération {opName} de {nb1} et {nb2} donne {resultat}</div>
+}
+
+const somme = (a, b) => a + b
+const affichage = <Calcul nb1={5} nb2={10} operation={somme} />
+```
