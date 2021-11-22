@@ -27,10 +27,21 @@ const somme = (a, b) => a + b
 const affichage = <Calcul nb1={5} nb2={10} operation={somme} />
 ```
 
-⚠️ Si on utilise un `state` on peut passer par exemple une fonction `handleClick` en `onClick`, mais on ne peut pas définir des valeurs dans `handleClick` sinon ça boucle infini
+⚠️ Lorsqu'on passe une fonction dans un évènement, `React` renvoi comme 1er paramètre un `event`
+
+```jsx
+const handleClick = (a = nb1, b = nb2) => {setTest(a + b)} // Retournera [object] car a est un event
+<div onClick={handleClick}>{test}</div>
+```
+
+⚠️ Si on utilise un `state` on peut passer par exemple une fonction `handleClick` en `onClick`, mais on ne peut pas définir des valeurs dans `handleClick` sinon ça boucle infini.
+
+🆗 Pour que ça fonctionne on utilise une fonction fléchée
 
 ```jsx
 const [test, setTest] = setState("Click sur moi")
 const handleClick = (a, b) => {setTest(a + b)}
+
 <div onClick={handleClick(50, 50)}>{test}</div> // Ne fonctionnera pas !
+<div onClick={() => handleClick(50, 50)}>{test}</div> // OK
 ```
