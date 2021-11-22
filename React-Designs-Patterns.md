@@ -26,3 +26,11 @@ function Calcul({nb1, nb2, operation}) {
 const somme = (a, b) => a + b
 const affichage = <Calcul nb1={5} nb2={10} operation={somme} />
 ```
+
+⚠️ Si on utilise un `state` on peut passer par exemple une fonction `handleClick` en `onClick`, mais on ne peut pas définir des valeurs dans `handleClick` sinon ça boucle infini
+
+```jsx
+const [test, setTest] = setState("Click sur moi")
+const handleClick = (a, b) => {setTest(a + b)}
+<div onClick={handleClick(50, 50)}>{test}</div> // Ne fonctionnera pas !
+```
