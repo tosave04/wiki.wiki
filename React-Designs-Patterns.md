@@ -76,3 +76,18 @@ const Toto = ({data}) => {
 
 <TotoWithChangement />
 ```
+
+## Props Drilling
+
+On fait transiter des pops de composant à composant
+
+```jsx
+const Toto = ({data}) => return <p>Le contenu de la data est : {data}</p>
+
+const Header = ({data}) => return <div><Toto data={data} /></div>
+
+const App = () {
+  const data = 'une donnée quelconque'
+  return <Header data={data} />
+}
+```
