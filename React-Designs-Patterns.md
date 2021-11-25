@@ -48,3 +48,8 @@ const handleClick = (a, b) => {setTest(a + b)}
 <div onClick={handleClick(50, 50)}>{test}</div> // Ne fonctionnera pas !
 <div onClick={() => handleClick(50, 50)}>{test}</div> // OK
 ```
+
+## HOC
+
+un composant d’ordre supérieur est une fonction qui accepte un composant et renvoie un nouveau composant.
+
