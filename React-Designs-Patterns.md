@@ -91,3 +91,22 @@ const App = () {
   return <Header data={data} />
 }
 ```
+
+⚠️ Attention ça peut devenir lourd s'il y a trop de sous-composants !
+
+## State Hoisting
+
+On peut remonter des states communs vers un composant parent
+
+```jsx
+const [data] = React.useState("Une donnée par défaut)
+
+return (
+  <>
+    <Header data={data} /> // On passe en props comme d'hab
+    <Affichage data={data} />
+  </>
+)
+```
+
+
