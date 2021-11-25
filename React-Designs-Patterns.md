@@ -2,7 +2,7 @@
 
 ## Proxy Components
 
-Ce sont des Components qui retournent un fragment
+Ce sont des Components réutilisables (ex: fragment)
 
 ```jsx
 function Button(props) {
