@@ -111,7 +111,7 @@ return (
 
 ## Lifting State Up
 
-Permet de partager des `states` avec des composants proches
+Permet de partager des `states` avec des composants proches, remonter les `states` dynamiquement dans le composant parent
 
 ```jsx
 const [data, setData] = React.useState("Une donnée par défaut")
