@@ -51,5 +51,28 @@ const handleClick = (a, b) => {setTest(a + b)}
 
 ## HOC
 
-un composant d’ordre supérieur est une fonction qui accepte un composant et renvoie un nouveau composant.
+un composant d’ordre supérieur `HOC` est une fonction qui accepte un composant et renvoie un nouveau composant après lui avoir appliqué des changements.
 
+```jsx
+// Notre HOC
+// On y passe les props de base + de la nouvelle data
+const withChangement = (WrappedComponent, selectData) => {
+  return props => {
+    // Nos calcules pour obtenir du data
+    return <WrappedComponent data={data} {...props} />
+  }
+}
+
+// On applique notre HOC sur le composant Toto
+const TotoWithChangement = withChangement(
+  Toto,
+  DataSource
+)
+
+// On pense à injecter la data de withChangement
+const Toto = ({data}) => {
+  <div key="{data.id}">{data.texte}</div>
+}
+
+<TotoWithChangement />
+```
