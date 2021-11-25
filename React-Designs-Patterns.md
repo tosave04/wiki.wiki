@@ -99,7 +99,7 @@ const App = () {
 On peut remonter des states communs vers un composant parent
 
 ```jsx
-const [data] = React.useState("Une donnée par défaut)
+const [data] = React.useState("Une donnée par défaut")
 
 return (
   <>
@@ -114,7 +114,7 @@ return (
 Permet de partager des `states` avec des composants proches
 
 ```jsx
-const [data, setData] = React.useState("Une donnée par défaut)
+const [data, setData] = React.useState("Une donnée par défaut")
 
 return (
   <>
