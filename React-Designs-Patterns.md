@@ -109,4 +109,17 @@ return (
 )
 ```
 
+## Lifting State Up
 
+Permet de partager des `states` avec des composants proches
+
+```jsx
+const [data, setData] = React.useState("Une donnée par défaut)
+
+return (
+  <>
+    <Header onDataChange={newData => setData(newData)} />
+    <Affichage data={data} />
+  </>
+)
+```
