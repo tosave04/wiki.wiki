@@ -6,12 +6,39 @@
 
 ## React.useState
 
-Utilisation des variables locales
+### Utilisation de useState
+
+```jsx
+const [data] = React.useState("Une donnée")
+
+const [data, setData] = React.useState("Une donnée par défaut")
+setData("La nouvelle donnée")
+```
+
+Voir
+[State Hoisting](React-Designs-Patterns#state-hoisting) et
+[Lifting State Up](React-Designs-Patterns#lifting-state-up) pour une utilisation plus poussée
+
+### Utilisation des variables locales
 
 ```jsx
 localStorage.setItem('email', event.target.value)
-const localstorage = window.localStorage.getItem('email')
+const localstorage = window.localStorage.getItem('email') // window. facultatif
 ```
+
+### Lazy initialisation
+
+Pour initialiser un useState avec une opération couteuse (ex: fonction longue ou localStorage)
+
+Ce qui permet de ne pas faire d'appels en boucle
+
+```jsx
+const [data, setData] = React.useState(() => "fonction longue" || "Une donnée par défaut")
+// Pour éviter la boucle on utilise une fonction () =>
+// Si l'appel ne retourne rien on peut par exemple utiliser || (ou) pour définir une valeur
+```
+
+[Documentation useState](https://fr.reactjs.org/docs/hooks-state.html)
 
 ## React.useEffect
 
