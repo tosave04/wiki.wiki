@@ -1,4 +1,4 @@
-[Accueil](home) > React Hooks
+[Accueil](home) > Utilisation des Hooks
 
 # Cycle de vie (simplifié)
 
