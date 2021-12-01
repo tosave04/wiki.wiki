@@ -6,7 +6,12 @@
 
 `Indispensable à connaître`
 
-Variables | Opérations | Console | Fonctions | Boucles | Conditions
+[Variables](Javascript-Bases#variables) |
+[Opérations](Javascript-Bases#opérations) |
+[Console](Javascript-Bases#console) |
+[Fonctions](Javascript-Bases#fonctions) |
+[Boucles](Javascript-Bases#boucles) |
+[Conditions](Javascript-Bases#conditions)
 
 ### [Manipulation du DOM](Javascript-DOM)
 
