@@ -1,3 +1,18 @@
+# Cycle de vie (simplifié)
+* **Mounting**
+  * Création du composant
+  * Initialisation des `states`, `props` ...
+  * Render : Rendu initial (Génération du `DOM`, `HTML` ...)
+  * Déclenchement des `effects`
+
+* **Updating** - Lorsqu'il y a un changement (`states`, `props` ...)
+  * Mise à jour du rendu
+  * Nettoyage (cleanup) puis déclenchement des `effects`
+
+* **Unmounting** - Lorsqu'on détruit le composant, quitte la page ...
+  * Nettoyage des `effects`
+  * Destruction du composant ...
+
 # Utilisation des Hooks
 
 ⚠️ Appeler toujours les `Hooks` à la racine des composants (interdit dans les boucles, if ...)
@@ -60,7 +75,7 @@ useEffect(() => {
 }, [count])
 ```
 
-Autrement dit, seulement si `input` _(option)_ est modifié on exécute `effect` suivi du `cleanup` _(option)_
+Autrement dit, seulement si `input` _(option)_ est modifié on exécute `effect` et on retourne la fonction de `cleanup` _(option)_
 
 ```jsx
 useEffect(() => {
@@ -68,6 +83,8 @@ useEffect(() => {
   return () => {cleanup}
 }, [input])
 ```
+
+S'il n'y a pas de `input`, on exécute `effect` à chaque update du composant
 
 Il est possible d'utiliser plusieurs `useEffect` dans un même composant, ce qui simplifie l'organisation du code
 
