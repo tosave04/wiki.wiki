@@ -1,4 +1,7 @@
+[Accueil](home) > React Hooks
+
 # Cycle de vie (simplifié)
+
 * **Mounting**
   * Création du composant
   * Initialisation des `states`, `props` ...
