@@ -56,6 +56,7 @@ useEffect(() => {
 
   // Optionnel : On peut passer une liste de variables en 2nd argument
   // L'effet ne sera pas exécuté tant que ces variables n'auront pas étés modifiées
+  // Peut contenir des states ou des props
 }, [count])
 ```
 
