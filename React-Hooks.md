@@ -28,7 +28,7 @@ const localstorage = window.localStorage.getItem('email') // window. facultatif
 
 ### Lazy initialisation
 
-Pour initialiser un useState avec une opération couteuse (ex: fonction longue ou localStorage)
+Pour initialiser un `useState` avec une opération couteuse (ex: fonction longue ou `localStorage`)
 
 Ce qui permet de ne pas faire d'appels en boucle
 
@@ -41,6 +41,27 @@ const [data, setData] = React.useState(() => "fonction longue" || "Une donnée p
 [Documentation useState](https://fr.reactjs.org/docs/hooks-state.html)
 
 ## React.useEffect
+
+Les `useEffect` s'exécutent qu'après que `React` est modifié le `DOM`
+
+Permet l'exécution d'effet de bord dans les fonctions composants
+
+```jsx
+useEffect(() => {
+  // Action à effectuer ici ... ex: Changement de titre, abonnement et utilisation API
+  document.title = `Vous avez cliqué ${count} fois`
+
+  // Optionnel : On peut effectuer un nettoyage des effets en retournant une fonction
+  return () => {"ex: Désabonnement d'une API"}
+
+  // Optionnel : On peut passer une liste de variables en 2nd argument
+  // L'effet ne sera pas exécuté tant que ces variables n'auront pas étés modifiées
+}, [count])
+```
+
+Il est possible d'utiliser plusieurs `useEffect` dans un même composant, ce qui simplifie l'organisation du code
+
+[Documentation useEffect](https://fr.reactjs.org/docs/hooks-effect.html)
 
 ## React.useContext
 
