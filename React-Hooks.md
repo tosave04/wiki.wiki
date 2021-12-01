@@ -59,6 +59,15 @@ useEffect(() => {
 }, [count])
 ```
 
+Autrement dit, seulement si `input` _(option)_ est modifié on exécute `effect` suivi du `cleanup` _(option)_
+
+```jsx
+useEffect(() => {
+  effect
+  return () => {cleanup}
+}, [input])
+```
+
 Il est possible d'utiliser plusieurs `useEffect` dans un même composant, ce qui simplifie l'organisation du code
 
 [Documentation useEffect](https://fr.reactjs.org/docs/hooks-effect.html)
