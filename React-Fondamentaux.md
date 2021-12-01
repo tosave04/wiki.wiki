@@ -1,4 +1,4 @@
-[Accueil](home) > Les bases du JavaScript
+[Accueil](home) > Les Fondamentaux de React
 
 # Les Fondamentaux de React
 
