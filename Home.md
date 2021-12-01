@@ -17,7 +17,9 @@
 
 `Manipulations du DOM par Javascript (bon à savoir)`
 
-Éléments | Attributs | Évènements
+[Éléments](Javascript-DOM#Éléments) |
+[Attributs](Javascript-DOM#attributs) |
+[Évènements](Javascript-DOM#Évènements)
 
 ### [Prérequis JavaScript ES6](JavaScript-ES6)
 
