@@ -13,6 +13,6 @@ React.useEffect(() => { // En fin de chargement de HTML et DOM
 
     .then(json => json.books) // On traite la promise json
 
-}, [query]) // Uniquement si query est modifié
+}, [query]) // Uniquement si query est modifié dans le composant
 ```
 
