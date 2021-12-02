@@ -55,6 +55,8 @@ useState | useEffect | useContext
 
 useRef | useReducer
 
+## React Avancé
 
+### [Divers utilisation de React](React-Divers)
 
-
+[Appels HTTP](React-Divers#appels-http-simple)
