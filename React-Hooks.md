@@ -113,7 +113,7 @@ refContainer.current // Pour accéder au contenu
 ### Accéder à un enfant
 
 ```jsx
-const inputEl = useRef(null) // 2) Récupère l'élément du DOM par la ref (un peu comme document.getElementById)
+const inputEl = useRef(null) // 2) Permet de créer une référence vers un élément du DOM (comme document.getElementById)
 const onButtonClick = () => {
   inputEl.current.focus() // 3) Usage ex : On donne le focus à l'élément input dont la `ref` est `inputEl`
 }
