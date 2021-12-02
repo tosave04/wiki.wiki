@@ -2,7 +2,7 @@
 
 # Divers utilisation de React
 
-## Appels HTTP Simple
+## Appels HTTP Simple (fetch)
 
 ```jsx
 React.useEffect(() => { // En fin de chargement de HTML et DOM
@@ -15,4 +15,6 @@ React.useEffect(() => { // En fin de chargement de HTML et DOM
 
 }, [query]) // Uniquement si query est modifié dans le composant
 ```
+
+## Appels HTTP Avancés
 
