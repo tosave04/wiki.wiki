@@ -1,4 +1,4 @@
-[Accueil](home) > Les bases du JavaScript
+[Accueil](home) > Divers utilisation de React
 
 # Divers utilisation de React
 
