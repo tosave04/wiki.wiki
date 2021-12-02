@@ -7,9 +7,9 @@
 ```jsx
 React.useEffect(() => { // En fin de chargement de HTML et DOM
 
-  fetch(`https://hn.algolia.com/api/v1/search?query=${query}`) // On appel une API qui retourne une promise
+  fetch(`https://hn.algolia.com/api/v1/search?query=${query}`) // Appel API qui retourne une promise
 
-    .then(response => response.json()) // On décode la réponse de fetch response en Json qui retourne une promise
+    .then(response => response.json()) // On décode avec json() qui retourne une promise
 
     .then(json => json.books) // On traite json
 
