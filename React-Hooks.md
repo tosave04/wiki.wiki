@@ -97,4 +97,32 @@ Il est possible d'utiliser plusieurs `useEffect` dans un même composant, ce qui
 
 ## React.useRef
 
+`useRef` Contient une valeur modifiable dans sa propriété `.current`
+
+### Stocker des données
+
+On peut y stocker des données utilisables pendant tous le cycle de vie du composant
+
+⚠️ Le changement d'une valeur de `useRef` n'entraîne pas un rafraîchissement du composant !
+
+```jsx
+const refContainer = useRef(initialValue)
+refContainer.current // Pour accéder au contenu
+```
+
+### Accéder à un enfant
+
+```jsx
+const inputEl = useRef(null) // Récupère un élément du DOM par sa `ref`
+const onButtonClick = () => {
+  inputEl.current.focus() // On donne le focus à l'élément input dont la `ref` est `inputEl`
+}
+return (
+  <>
+    <input ref={inputEl} type="text" /> // On donne la ref à input pour le récupérer avec le useRef
+    <button onClick={onButtonClick}>Donner le focus au champ</button>
+  </>
+)
+```
+
 ## React.useReducer
