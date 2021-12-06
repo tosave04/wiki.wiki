@@ -2,7 +2,7 @@
 
 # Divers utilisation de React
 
-## Appels HTTP Simple (fetch)
+## Appels HTTP (fetch)
 
 ```jsx
 React.useEffect(() => { // En fin de chargement de HTML et DOM
@@ -18,5 +18,35 @@ React.useEffect(() => { // En fin de chargement de HTML et DOM
 }, [query]) // Uniquement si query est modifié dans le composant
 ```
 
-## Appels HTTP Avancés
+## ErrorBoundary
+
+Après le `catch` on test s'il y a une erreur `if(error)` et on lève une exception qu'on défini à l'aide de `throw`
+
+```jsx
+if(error) {
+  throw error
+}
+```
+
+Ensuite on utilise `ErrorBoundary` pour entourer `wrapper` le composant pour lequel on veut traiter les erreurs
+
+[Documentation ErrorBoundary](https://fr.reactjs.org/docs/error-boundaries.html)
+
+Il existe une dépendance à installer avec `npm install --save react-error-boundary`
+
+[Github react-error-boundary](https://www.npmjs.com/package/react-error-boundary)
+
+```jsx
+import {ErrorBoundary} from 'react-error-boundary'
+
+// Il faut donner une key unique pour que ErrorBoundary n'affiche pas une erreur de façon persistante
+// FallbackComponent est le composant qui va être affiché en cas d'erreur
+// Sinon c'est le composant enfant MonComposant qui sera afficher normalement
+
+<ErrorBoundary key={keyUnique} FallbackComponent={ErrorDisplay}>
+  <MonComposant />
+</ErrorBoundary>
+```
+
+
 
