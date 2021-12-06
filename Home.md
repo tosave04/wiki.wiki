@@ -59,4 +59,5 @@ useRef | useReducer
 
 ### [Divers utilisation de React](React-Divers)
 
-[Appels HTTP](React-Divers#appels-http-simple)
+[Appels HTTP](React-Divers#appels-http-simple) |
+[ErrorBoundary](React-Divers#errorboundary)
