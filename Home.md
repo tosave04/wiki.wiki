@@ -53,9 +53,13 @@ Props Drilling | State Hoisting | Lifting State Up
 
 `Les principaux Hooks que tous le monde utilise (ou devrait)`
 
-useState | useEffect | useContext
+useState | useEffect | useRef
 
-useRef | useReducer
+`Des Hooks plus avancés qui simplifient la vie`
+
+useReducer | useCallBack | useLayoutEffect
+
+useImperativeHandle | useContext | useDebugValue
 
 ## React Avancé
 
