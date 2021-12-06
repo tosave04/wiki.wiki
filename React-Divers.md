@@ -13,6 +13,8 @@ React.useEffect(() => { // En fin de chargement de HTML et DOM
 
     .then(json => setData(json.hits)) // On traite la promise json
 
+    .catch(err => setError(err)) // On traite les erreurs
+
 }, [query]) // Uniquement si query est modifié dans le composant
 ```
 
