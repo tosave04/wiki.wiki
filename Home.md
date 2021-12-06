@@ -51,6 +51,8 @@ Props Drilling | State Hoisting | Lifting State Up
 
 ### [Utilisation des Hooks](React-Hooks)
 
+`Les principaux Hooks que tous le monde utilise (ou devrait)`
+
 useState | useEffect | useContext
 
 useRef | useReducer
