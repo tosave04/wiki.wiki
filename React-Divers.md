@@ -20,7 +20,7 @@ React.useEffect(() => { // En fin de chargement de HTML et DOM
 
 ## ErrorBoundary
 
-Après le `catch` on test s'il y a une erreur `if(error)` et on lève une exception qu'on défini à l'aide de `throw`
+Après un `catch` qui stock les `error` on test s'il y a une erreur `if(error)` et on lève une exception qu'on défini à l'aide de `throw`
 
 ```jsx
 if(error) {
