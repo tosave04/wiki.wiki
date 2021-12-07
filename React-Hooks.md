@@ -44,6 +44,15 @@ localStorage.setItem('email', event.target.value)
 const localstorage = window.localStorage.getItem('email') // window. facultatif
 ```
 
+⚠️ La clé et la valeur sont forcément des `string`, pour stocker des objets on peut utiliser `JSON`
+
+```jsx
+const monJson = JSON.stringify(valeur) // On encode en Json
+const maValeur = JSON.parse(monJson) // On décode du Json
+```
+
+`localstorage` reste stocké VS `sessionStorage` qui s'efface à la fermeture de la page
+
 ### Lazy initialisation
 
 Pour initialiser un `useState` avec une opération couteuse (ex: fonction longue ou `localStorage`)
