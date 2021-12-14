@@ -2,6 +2,8 @@
 ## API REST
 ### Axios
 Gestion de requêtes `POST` `GET` `PUT` `DELETE` vers des API `REST`, `GraphQL` etc...
+
+[Tutorial](https://www.digitalocean.com/community/tutorials/react-axios-react-fr)
 ```jsx
 $ npm install axios
 import axios from 'axios'
@@ -15,7 +17,8 @@ React.useEffect(() => {
 
 ## Graphiques
 ### React-highcharts
-Todo: à étudier - [Créer un Chart avec React](https://medium.com/how-to-react/create-a-stock-chart-in-react-js-677be5f2f356)
+Todo : Librairie à étudier -
+[Créer un Chart avec React](https://medium.com/how-to-react/create-a-stock-chart-in-react-js-677be5f2f356)
 ```jsx
 $ npm i react-highcharts moment --save
 import ReactHighcharts from 'react-highcharts/ReactHighstock.src'
@@ -23,7 +26,8 @@ import ReactHighcharts from 'react-highcharts/ReactHighstock.src'
 
 ## Date & Heure
 ### Moment
-Manipulation des dates ([Documentation](https://momentjs.com/docs/))
+Manipulation des dates -
+[Documentation](https://momentjs.com/docs/)
 ```jsx
 $ npm install moment
 import moment from 'moment'
