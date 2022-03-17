@@ -49,7 +49,7 @@ Proxy Components | Props Functions | HOC
 
 Props Drilling | State Hoisting | Lifting State Up
 
-### [Utilisation des Hooks](React-Hooks)
+### [Utilisation des Hooks](React-Hooks) et [des Hooks avancés](React-Hooks-Avancés)
 
 `Les principaux Hooks que tous le monde utilise (ou devrait)`
 
