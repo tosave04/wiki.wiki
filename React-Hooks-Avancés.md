@@ -5,7 +5,7 @@
 ## useReducer
 
 `useReducer` prend comme arguments : 
-* `reducer` qui est la logique de fonctionnement et qui a prend
+* `reducer` qui est la logique de fonctionnement avec les signatures
   * `state` un état ou un objet de plusieurs états
   * `action` la définition de l'action à effectuer
 * `initialState` la ou les valeurs initiales des states
@@ -32,3 +32,5 @@ const increment = (quantite = 1) => disptach({type: 'INCREMENT', payload: quanti
 <p>Le compteur affiche {state.compteur} et la valeur aléatoire est {state.random}</p>
 <input type="button" onClick={() => increment(10)} value="+10" />
 ```
+
+En gros `useReduce` équivaut à `useState` avec la gestion de l'état précédent en prime
