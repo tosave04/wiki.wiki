@@ -15,7 +15,7 @@ Les retours sont :
 * `state` l'ensemble des states
 * `dispatch` qui permet de définir l'action à effectuer
 
-`payload` peut être utilisé pour envoyer une quantité
+`payload` 'charge utile" souvent utilisé pour envoyer une valeur (nom optionnel)
 
 ```jsx
 const reducer = (state, action) => {
