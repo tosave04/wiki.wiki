@@ -35,4 +35,4 @@ const increment = (quantite = 1) => disptach({type: 'INCREMENT', payload: quanti
 
 Avec `useState` on a un `state` qu'on peut modifier nous même avec `setState()`
 
-Avec `reducer` on prend le `state` initial et on lui applique une action prédéfinie dans le `reducer` avec les réglages de `dispatch()`
+Avec `useReduce` on prend le `state` initial et on lui applique une action prédéfinie dans le `reducer` avec les réglages de `dispatch()`
