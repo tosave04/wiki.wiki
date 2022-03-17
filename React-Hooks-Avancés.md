@@ -33,4 +33,6 @@ const increment = (quantite = 1) => disptach({type: 'INCREMENT', payload: quanti
 <input type="button" onClick={() => increment(10)} value="+10" />
 ```
 
-En gros `useReduce` équivaut à `useState` avec la gestion de l'état précédent en prime
+Avec `useState` on a un `state` qu'on peut modifier nous même avec `setState()`
+
+Avec `reducer` on prend le `state` initial et on lui applique une action prédéfinie dans le `reducer` avec les réglages de `dispatch()`
