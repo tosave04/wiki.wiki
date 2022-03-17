@@ -22,7 +22,7 @@ const reducer = (state, action) => {
   if (action.type = 'INCREMENT') {
     return {...state, compteur: state.compteur + action.payload, random: Math.random()}
   }
-  else throw new Error()
+  else throw new Error("Action non supportée")
 }
 
 const [state, dispatch] = React.useReducer(reducer, {compteur: 0, random: 0})
