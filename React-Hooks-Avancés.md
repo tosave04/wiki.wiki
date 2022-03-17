@@ -1,6 +1,34 @@
-[Accueil](home) > Utilisation des Hooks
+[Accueil](home) > Utilisation des Hooks Avancés
 
 # React Hooks Avancés
 
-# Cycle de vie (simplifié)
+## useReducer
 
+`useReducer` prend comme arguments : 
+* `reducer` qui est la logique de fonctionnement et qui a prend
+  * `state` un état ou un objet de plusieurs états
+  * `action` la définition de l'action à effectuer
+* `initialState` la ou les valeurs initiales des states
+* `init` (option) Créer l’état local initial paresseusement
+
+Les retours sont : 
+* `state` l'ensemble des states
+* `dispatch` qui permet de définir l'action à effectuer
+
+`payload` peut être utilisé pour envoyer une quantité
+
+```jsx
+const reducer = (state, action) => {
+  if (action.type = 'INCREMENT') {
+    return {...state, compteur: state.compteur + action.payload, random: Math.random()}
+  }
+  else throw new Error()
+}
+
+const [state, dispatch] = React.useReducer(reducer, {compteur: 0, random: 0})
+
+const increment = (quantite = 1) => disptach({type: 'INCREMENT', payload: quantite})
+
+<p>Le compteur affiche {state.compteur} et la valeur aléatoire est {state.random}</p>
+<input type="button" onClick={() => increment(10)} value="+10" />
+```
