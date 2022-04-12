@@ -111,6 +111,8 @@ return <FancyInput ref={composantRef} onChange={handleCheck} />
 
 ## useContext
 
+### Context
+
 Permet de s'affranchir du `Props Drilling` en passant des `props` vers les composants enfants
 
 ```jsx
@@ -129,6 +131,8 @@ function Enfants() {
   return `La valeur de MonContext est ${value}`
 }
 ```
+
+### Provider
 
 Exemple de `Provider` plus poussé et détaillé
 ```jsx
@@ -151,6 +155,21 @@ function App() <ThemeProvider><Enfants /></ThemeProvider>
 function Enfants() {
   const [theme, setTheme] = React.useContext(MonContext) // On peut maintenant utiliser setTheme
   return `La valeur de MonContext est ${value}`
+}
+```
+
+### Consumer
+
+On crée un `consumer` pour nous simplifier l'utilisation de `useContext` tout en gérant les erreurs
+```jsx
+function useTheme() {
+  const context = React.useContext(ThemeContext)
+  if (!context) {
+    throw new Error('useTheme doit etre dans ThemeProvider')
+  }
+  // On peut adapté le code et le retour comme tout state manager
+  // Ici on admet que le context ne gère que les Theme
+  return context
 }
 ```
 
