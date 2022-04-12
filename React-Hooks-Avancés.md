@@ -73,6 +73,28 @@ Signature identique à celle de `useEffect`
 
 ## useImperativeHandle
 
+Personnalise l’instance de `ref` et permet l'utilisation de fonctions impératives personnalisées par le `parent`
+
+useImperativeHandle s'utilise avec une encapsulation du composant concerné par `forwardRef`
+
+```jsx
+function FancyInput(props, ref) {
+  const inputRef = useRef() // On défini la ref interne de input
+  useImperativeHandle(ref, () => ({ // Objet de fonctions impératives utilisables
+    focus: () => {
+      inputRef.current.focus()
+    }
+  }))
+  return <input ref={inputRef} ... />
+}
+FancyInput = forwardRef(FancyInput) // Encapsulation par forwardRef
+
+// Exemple d'utilisation dans le parent
+const composantRef = React.useRef() // On défini la ref de FancyInput
+const handleCheck = () => composantRef.current.focus() // On utilise la fonction impérative
+return <FancyInput ref={composantRef} onChange={handleCheck} />
+```
+
 ## useContext
 
 ## useDebugValue
