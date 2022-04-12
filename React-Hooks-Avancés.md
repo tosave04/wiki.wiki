@@ -121,11 +121,11 @@ function App() {
   <MonContext.Provider value={1}> {/* On peut modifier la valeur de MonContext */}
     <Enfants />
   </MonContext.Provider>
+  // value peut contenir ce qu'on veut, y compris des state, setState
 }
 
 function Enfants() {
   const value = React.useContext(MonContext) // On récupère la valeur de MonContext.Provider
-  const [value, setValue] = React.useContext(MonContext) // Si on veut modifier sa valeur
   return `La valeur de MonContext est ${value}`
 }
 ```
