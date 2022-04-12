@@ -82,7 +82,7 @@ Signature identique à celle de `useEffect`
 Pour attribuer l'utilisation de ref sur un composant on l'encapsule
 
 ```jsx
-const Composant = forwardRef((props, ref) => Le composant encapsulé)
+const Composant = forwardRef(({...props}, ref) => Le composant encapsulé avec ref en plus des props)
 ```
 
 ## useImperativeHandle
