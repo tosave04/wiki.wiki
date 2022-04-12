@@ -53,9 +53,12 @@ const memoizedCallback = useCallback(
 )
 ```
 
+Exemple d'application : [useFetchData.js](https://github.com/tosave04/wiki/blob/main/useFetchData.js) `useReducer` `useCallback` `Hook personnalisé`
+
 `useMemo` mémoïse et retourne le résultat au lieu de la fonction
 ```jsx
-const memoizedValue = useMemo(() => computeExpensiveValue(a, b), [a, b]) // (La fonction, Tableau de dépendance)
+const memoizedValue = useMemo(() => computeExpensiveValue(a, b), [a, b])
+// useMemo(() => La fonction, [Tableau de dépendance])
 ```
 
 ## useLayoutEffect
