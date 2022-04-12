@@ -75,6 +75,16 @@ Signature identique à celle de `useEffect`
 
 à n'utiliser que dans des cas très spécifiques ou `useEffect` peut poser problème
 
+## forwardRef
+
+`forwardRef` crée un composant React qui transfère la valeur de l’attribut `ref` qu’il reçoit à un autre composant plus bas dans l’arbre.
+
+Pour attribuer l'utilisation de ref sur un composant on l'encapsule
+
+```jsx
+const Composant = forwardRef((props, ref) => Le composant encapsulé)
+```
+
 ## useImperativeHandle
 
 Personnalise l’instance de `ref` et permet l'utilisation de fonctions impératives personnalisées par le `parent`
