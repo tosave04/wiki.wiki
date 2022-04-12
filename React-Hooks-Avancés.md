@@ -41,6 +41,8 @@ Avec `useReduce` on prend le `state` initial et on lui applique une logique dans
 
 ## useCallBack & useMemo
 
+### useCallBack
+
 `useCallBack` optimise les fonctions gourmandes
 
 Mémoïse une fonction (met en mémoire la structure) puis la renvoie
@@ -54,6 +56,8 @@ const memoizedCallback = useCallback(
 ```
 
 Exemple d'application : [useFetchData.js](https://github.com/tosave04/wiki/blob/main/useFetchData.js) `useReducer` `useCallback` `Hook personnalisé`
+
+### useMemo
 
 `useMemo` mémoïse et retourne le résultat au lieu de la fonction
 ```jsx
