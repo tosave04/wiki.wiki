@@ -63,6 +63,14 @@ const memoizedValue = useMemo(() => computeExpensiveValue(a, b), [a, b])
 
 ## useLayoutEffect
 
+Signature identique à celle de `useEffect`
+
+`useLayoutEffect` s’exécute de manière synchrone après que toutes les mutations du DOM ont eu lieu
+
+**Avant** que le navigateur ait pu procéder à l’affichage
+
+à n'utiliser que dans des cas très spécifiques ou `useEffect` peut poser problème
+
 ## useImperativeHandle
 
 ## useContext
