@@ -130,19 +130,24 @@ function Enfants() {
 }
 ```
 
-Exemple de `Provider` plus poussé
+Exemple de `Provider` plus poussé et détaillé
 ```jsx
+// (1) On déclare un Context
 const MonContext = React.createContext()
 
+// (2) On crée le Provider qui va gérer les données du Context
 function MonProvider(props) {
   const [exemple, setExemple] = React.useState(initialValue)
   const value = [theme, setTheme]
   // value peut contenir ce qu'on veut, objet, reducer, fonction ...
+  // props contient notamment children, càd les composants wrappés
   return <ThemeContext.Provider value={value} {...props} />
 }
 
+// (3) On wrap les composants concernés
 function App() <ThemeProvider><Enfants /></ThemeProvider>
 
+// On utilise les données stockées dans le Context
 function Enfants() {
   const [theme, setTheme] = React.useContext(MonContext) // On peut maintenant utiliser setTheme
   return `La valeur de MonContext est ${value}`
