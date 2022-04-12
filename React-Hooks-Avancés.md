@@ -111,6 +111,8 @@ return <FancyInput ref={composantRef} onChange={handleCheck} />
 
 ## useContext
 
+Permet de s'affranchir du `Props Drilling` en passant des `props` vers les composants enfants
+
 ```jsx
 const MonContext = React.createContext(1) // On crée le contexte avec une valeur initiale
 
