@@ -57,7 +57,7 @@ useState | useEffect | useRef
 
 `Des Hooks plus avancés qui simplifient la vie`
 
-useReducer | useCallBack | useLayoutEffect
+useReducer | useCallBack | useMemo | useLayoutEffect
 
 useImperativeHandle | useContext | useDebugValue
 
