@@ -89,7 +89,7 @@ function FancyInput(props, ref) {
 }
 FancyInput = forwardRef(FancyInput) // Encapsulation par forwardRef
 
-// Exemple d'utilisation dans le parent
+// Exemple dans un parent qui a besoin d'appeler focus()
 const composantRef = React.useRef() // On défini la ref de FancyInput
 const handleCheck = () => composantRef.current.focus() // On utilise la fonction impérative
 return <FancyInput ref={composantRef} onChange={handleCheck} />
