@@ -39,7 +39,7 @@ Avec `useReduce` on prend le `state` initial et on lui applique une logique dans
 
 `useReduce` prend souvent un objet de `state`, ce qui permet de gérer plusieurs états
 
-## useCallBack & useMemo
+## Optimisation par mémoïsation
 
 ### useCallBack
 
