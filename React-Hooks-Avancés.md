@@ -6,16 +6,16 @@
 
 `useReducer` prend comme arguments : 
 * `reducer` qui est la logique de fonctionnement avec les signatures
-  * `state` un état ou un objet de plusieurs états
-  * `action` la définition de l'action à effectuer
+  * `state` états actuels de `useReducer` (1 état ou un objet d'états)
+  * `action` c'est le retour du `dispatch` (définie les changements ou les actions à effectuer)
 * `initialState` la ou les valeurs initiales des states
 * `init` (option) Créer l’état local initial paresseusement
 
 Les retours sont : 
-* `state` l'ensemble des states
-* `dispatch` qui permet de définir l'action à effectuer
+* `state` l'ensemble des états associés au `useReducer`
+* `dispatch` qui permet de définir l'action à effectuer ou les états à modifier
 
-`payload` 'charge utile" souvent utilisé pour envoyer une valeur (nom optionnel)
+`payload` 'charge utile" souvent utilisé pour envoyer une valeur par `dispatch`
 
 ```jsx
 const reducer = (state, action) => {
@@ -35,6 +35,6 @@ const increment = (quantite = 1) => disptach({type: 'INCREMENT', payload: quanti
 
 Avec `useState` on a un `state` qu'on peut modifier nous même avec `setState()`
 
-Avec `useReduce` on prend le `state` initial et on lui applique une action prédéfinie dans le `reducer` avec les réglages de `dispatch()`
+Avec `useReduce` on prend le `state` initial et on lui applique une logique dans le `reducer` et on applique des changements par `dispatch()`
 
-`useReduce` prend souvent un objet de `state`, ce qui permet de gérer plusieurs valeurs
+`useReduce` prend souvent un objet de `state`, ce qui permet de gérer plusieurs états
