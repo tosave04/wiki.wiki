@@ -130,4 +130,23 @@ function Enfants() {
 }
 ```
 
+Exemple de `Provider` plus poussé
+```jsx
+const MonContext = React.createContext()
+
+function MonProvider(props) {
+  const [exemple, setExemple] = React.useState(initialValue)
+  const value = [theme, setTheme]
+  // value peut contenir ce qu'on veut, objet, reducer, fonction ...
+  return <ThemeContext.Provider value={value} {...props} />
+}
+
+function App() <ThemeProvider><Enfants /></ThemeProvider>
+
+function Enfants() {
+  const [theme, setTheme] = React.useContext(MonContext) // On peut maintenant utiliser setTheme
+  return `La valeur de MonContext est ${value}`
+}
+```
+
 ## useDebugValue
