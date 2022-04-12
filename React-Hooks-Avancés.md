@@ -38,3 +38,30 @@ Avec `useState` on a un `state` qu'on peut modifier nous même avec `setState()`
 Avec `useReduce` on prend le `state` initial et on lui applique une logique dans le `reducer` et on applique des changements par `dispatch()`
 
 `useReduce` prend souvent un objet de `state`, ce qui permet de gérer plusieurs états
+
+## useCallBack & useMemo
+
+`useCallBack` optimise les fonctions gourmandes
+
+Mémoïse une fonction (met en mémoire la structure) puis la renvoie
+```jsx
+const memoizedCallback = useCallback(
+  () => { // La fonction à mémoïser
+    doSomething(a, b);
+  },
+  [a, b], // Le tableau de dépendances qui déclenchent la re-mémoïsation de la fonction
+)
+```
+
+`useMemo` mémoïse et retourne le résultat au lieu de la fonction
+```jsx
+const memoizedValue = useMemo(() => computeExpensiveValue(a, b), [a, b]) // (La fonction, Tableau de dépendance)
+```
+
+## useLayoutEffect
+
+## useImperativeHandle
+
+## useContext
+
+## useDebugValue
