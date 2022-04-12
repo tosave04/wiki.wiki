@@ -111,4 +111,20 @@ return <FancyInput ref={composantRef} onChange={handleCheck} />
 
 ## useContext
 
+```jsx
+const MonContext = React.createContext(1) // On crée le contexte avec une valeur initiale
+
+function App() {
+  [...]
+  <MonContext.Provider value={1}> {/* On peut modifier la valeur de MonContext */}
+    <UnComposant />
+  </MonContext.Provider>
+}
+
+function UnComposant() {
+  const value = React.useContext(MonContext) // On récupère la valeur de MonContext.Provider
+  return `La valeur de MonContext est ${value}`
+}
+```
+
 ## useDebugValue
