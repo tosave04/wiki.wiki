@@ -119,12 +119,13 @@ const MonContext = React.createContext(1) // On crée le contexte avec une valeu
 function App() {
   [...]
   <MonContext.Provider value={1}> {/* On peut modifier la valeur de MonContext */}
-    <UnComposant />
+    <Enfants />
   </MonContext.Provider>
 }
 
-function UnComposant() {
+function Enfants() {
   const value = React.useContext(MonContext) // On récupère la valeur de MonContext.Provider
+  const [value, setValue] = React.useContext(MonContext) // Si on veut modifier sa valeur
   return `La valeur de MonContext est ${value}`
 }
 ```
