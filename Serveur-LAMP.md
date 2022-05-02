@@ -156,3 +156,91 @@ Redémarrage du service
 ```
 /etc/init.d/fail2ban restart
 ```
+
+## Gestion des Virtual Hosts
+
+Le vhost par defaut redirige tout ce qui vient du port 80 vers `/var/www/html`
+
+### Nouveau fichier de configuration
+
+Créer un fichier de configuration
+```
+sudo nano /etc/apache2/sites-available/example.com.conf
+```
+
+On y ajoute les informations suivantes
+```bash
+<VirtualHost *:80>
+  ServerName example.com # Le domaine qui correspond à cette configuration
+  ServerAlias www.example.com # Les autres domaines/sous-domaines qui doivent correspondre (ex: le www)
+  ServerAdmin webmaster@example.com # E-mail de l'administrateur
+  DocumentRoot /var/www/html/example.com/public # Dossier vers lequel pointer
+  
+  <Directory /var/www/html/example.com/public> # Configuration pour un dossier spécifique
+    # -Indexes : Empèche les listings
+    # FollowSymLinks : Apache utilise les liens symboliques quand actif
+    Options -Indexes +FollowSymLinks 
+    AllowOverride All # Directives de .htaccess qui peuvent remplacer la configuration
+  </Directory>
+  
+  # Spécifie l'emplacement des fichiers logs
+  ErrorLog ${APACHE_LOG_DIR}/example.com-error.log
+  CustomLog ${APACHE_LOG_DIR}/example.com-access.log combined
+</VirtualHost>
+```
+
+### Activer une configuration
+
+On active un Virtual Host et on test la configuration
+```
+sudo a2ensite example.com && sudo apachectl configtest
+```
+
+Pour désactiver un `Virtual Host`
+```
+sudo a2dissite example.com
+```
+
+On redémarre Apache
+```
+sudo systemctl restart apache2
+```
+
+## Let's Encrypt
+
+Let's Encrypt permet d'obtenir des certificats `SSL` gratuits
+
+Il va configurer les ports `SSL` des `Virtual Host` concernés
+
+### Ressources
+
+Aller sur le site officiel [https://certbot.eff.org](https://certbot.eff.org) pour récupérer la procédure d'installation la plus récente.
+
+### Installation de snapd
+
+```
+sudo apt update && sudo apt install snapd -y && sudo snap install core -y
+```
+
+### Installation de Let's Encrypt
+
+```
+sudo snap install --classic certbot
+```
+```
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+```
+
+### Configuration automatique pour Apache
+
+A faire de préférence après avoir configurer les `Virtual Hosts` et les noms de domaines
+
+Première utilisation, création des certificats ET configuration d'Apache
+```
+sudo certbot --apache
+```
+
+Pour obtenir de nouveaux certificats après qu'Apache est été configuré
+```
+sudo certbot certonly --apache
+```
