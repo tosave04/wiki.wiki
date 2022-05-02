@@ -75,9 +75,10 @@ On vérifie l'installation
 sudo service mysql status
 ```
 
-On sécurise l'installation
+On sécurise l'installation, dire oui (y) à tous est préférable
 ```
-sudo mysql_secure_installation```
+sudo mysql_secure_installation
+```
 
 ## Configuration
 
@@ -86,7 +87,7 @@ sudo mysql_secure_installation```
 sudo passwd root
 ```
 
-### Utilisateur droit root
+### Utilisateur avec droit root
 
 On ajoute un utilisateur qui aura les droits root
 ```
@@ -98,7 +99,60 @@ On donne les droits `root` à l'utilisateur
 sudo usermod -aG sudo NOM_UTILISATEUR
 ```
 
+Ajouter l'utilisateur au groupe www-data (on peut vérifier avec `groups NOM_UTILISATEUR`)
+```
+sudo gpasswd -a NOM_UTILISATEUR www-data
+```
+
 On se connecte sous le nouveau nom utilisateur
 ```
 su - NOM_UTILISATEUR
+```
+
+### Configuration des droits de www
+
+Donner le dossier www au groupe www-data
+```
+sudo chown -R www-data:www-data /var/www/ && sudo chmod -R 775 /var/www/
+```
+
+### Changer le port d'écoute du service SSH
+
+On change le port d'écoute pour accéder au serveur (penser à le changer sur PuTTY)
+```
+sudo nano /etc/ssh/sshd_config
+```
+
+Dé-commenter la ligne `#Port 22` et changer le numéro de port (max 65535)
+
+Redémarrer le service
+```
+sudo /etc/init.d/ssh restart
+```
+
+### Installation de Fail2ban
+On installe Fail2ban
+```
+sudo apt-get install fail2ban
+```
+
+On fait un backup du fichier de configuration
+```
+sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.conf.backup
+```
+
+Configuration de Fail2ban
+```
+sudo nano /etc/fail2ban/jail.conf
+```
+```bash
+ignoreip = 127.0.0.1 127.0.0.2 # Liste blanche
+findtime = 10m # Recherche d'anomalies dans les logs (ne pas mettre plus d'1h)
+bantime = 6h # Durée d'un banissement
+maxretry = 5 # Essais avant banissement
+```
+
+Redémarrage du service
+```
+/etc/init.d/fail2ban restart
 ```
