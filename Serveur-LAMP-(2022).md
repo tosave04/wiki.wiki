@@ -1,5 +1,9 @@
 # Debian 11
 
+Configuration d'un serveur LAMP sur une `Debian 11`
+
+`Apache 2` `MySQL 8.0` `PHP 8.1` `Configuration` `Port SSH` `Fail2ban` `Virtual Hosts` `Let's Encrypt (SSL)` `Composer`
+
 ## Installation
 
 ### Apache 2
