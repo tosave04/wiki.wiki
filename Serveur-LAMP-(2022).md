@@ -244,3 +244,21 @@ Pour obtenir de nouveaux certificats après qu'Apache est été configuré
 ```
 sudo certbot certonly --apache
 ```
+
+## Composer
+
+Installation de composer en global sur la machine (gestionnaire PHP)
+```
+cd ~
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
+sudo chmod +x /usr/local/bin/composer
+```
+
+Vérification avec la commande `composer --version`
+
+Mise à jour avec la commande `composer self-update`
+
+## Node.js
+
+Installation de Node.js en global sur la machine
