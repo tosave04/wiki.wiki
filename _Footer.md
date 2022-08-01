@@ -1,8 +1,8 @@
-Ceci est un pied ...
+[Wiki pour Debian & LAMP](https://github.com/fermeturegarage/dolivel/wiki)
 
-[Wiki pour Debian](https://github.com/fermeturegarage/dolivel/wiki)
+***
 
-[Accueil du Wiki](home)
+[Accueil du présent Wiki](home)
 
 [Création d'une application monopage React](https://fr.reactjs.org/docs/create-a-new-react-app.html)
 
