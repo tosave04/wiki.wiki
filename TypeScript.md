@@ -1,5 +1,7 @@
 # TypeScript pour React
 
+[Documentation](https://react-typescript-cheatsheet.netlify.app/docs/advanced/patterns_by_usecase/#wrappingmirroring)
+
 ## Les Props de composants
 
 ### Children
